@@ -1,0 +1,169 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Partie Services</title>
+<style>
+
+    /* *{
+        margin: 0;
+        padding: 0;
+    } */
+
+    .service{
+        width: 100%;
+        height: auto;
+        background-color: whitesmoke;
+    }
+
+    marquee{
+        background-color: blue;
+    }
+
+    .service .haut{
+        margin-top: 40px;
+        text-align: center;
+    }
+
+    .service .haut p{
+        color: whitesmoke;
+        font-size: 25px;
+    }
+
+    .service .les-services{
+        background-color: transparent;
+        margin-top: 30px;
+        padding: 15px;
+        width: 300px;
+        height: 70vh;
+        text-align: center;
+        box-shadow: 0 0 10px gray;
+        border-radius: 10px;
+        background-color: cyan;
+        transition: 3s;
+    }
+
+    .service .les-services:hover{
+        transform: scale(1.1);
+    }
+
+    .les-services img{
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        border: 2px solid black;
+    }
+
+    .les-services p{
+        color: gray;
+        font-size: 20px;
+    }
+
+    .les-services button a{
+        text-decoration: none;
+        color: black;
+    }
+
+    .les-services button{
+        border: 2px solid green;
+        padding: 10px;
+        border-radius: 5px;
+        transition: 2s;
+    }
+
+    .les-services button:hover{
+        background: chartreuse;
+        border: 2px solid black;
+    }
+
+    .les-services button:hover a{
+        color: blue;
+    }
+
+    .flexdirection{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        row-gap: 35px;
+        column-gap: 10px;
+        place-items: center;
+    }
+</style>
+</head>
+<body>
+    <!-- Partie des services -->
+     <section class="service" id="service1">
+        <div class="haut">
+          <h1>Nos Services</h1>
+          <marquee behavior="" direction="">
+            <p>Lorem ipsum dolor sit amet consectetur, 
+            adipisicing elit. Dolorum porro ea modi 
+            facilis omnis.
+            </p></marquee>
+        </div>
+
+    <div class="flexdirection">
+        <div class="les-services">
+             <img src="https://img.freepik.com/vecteurs-libre/page-destination-conception-sites-web-dessin-anime_52683-70880.jpg" alt="image">
+            <h2>Web Design</h2>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+              Doloribus aliquid deleniti a eum molestias illo quod modi 
+              qui maiores sit!
+            </p>
+            <button type=""><a href="#">Plus de détails?</a></button>
+            </div>
+<!-- Fin web design -->
+        <div class="les-services">
+             <img src="https://echopx.com/wp-content/uploads/2022/06/ui-ux-design.jpg" alt="image">
+            <h2>UX/UI Design</h2>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+              Doloribus aliquid deleniti a eum molestias illo quod modi 
+              qui maiores sit!
+            </p>
+            <button type=""><a href="#">Plus de détails?</a></button>
+        </div>
+<!-- fin UX/UI -->
+        <div class="les-services">
+             <img src="https://www.channelsale.com/blog/wp-content/uploads/2023/03/E-Commerce-in-2023.jpeg" alt="image">
+            <h2>E-commerce</h2>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+              Doloribus aliquid deleniti a eum molestias illo quod modi 
+              qui maiores sit!
+            </p>
+            <button type=""><a href="#">Plus de détails?</a></button>
+        </div>
+<!-- Fin E-commerce -->
+            <div class="les-services">
+             <img src="https://www.zabala.fr/wp-content/uploads/2023/11/intelligence-artificielle-et-conseil.jpg" alt="image">
+            <h2>IA</h2>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+              Doloribus aliquid deleniti a eum molestias illo quod modi 
+              qui maiores sit!
+            </p>
+            <button type=""><a href="#">Plus de détails?</a></button>
+        </div>
+<!-- Fin IA -->
+        <div class="les-services">
+             <img src="https://www.wppourlesnuls.com/wp-content/uploads/2019/08/WordPress-logotype-alternative-white.png" alt="image">
+            <h2>Wordpress</h2>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+              Doloribus aliquid deleniti a eum molestias illo quod modi 
+              qui maiores sit!
+            </p>
+            <button type=""><a href="#">Plus de détails?</a></button>
+        </div>
+<!-- Fin Wordpress -->
+        <div class="les-services">
+             <img src="https://t3.ftcdn.net/jpg/00/92/01/30/240_F_92013034_wxFpIrag5a5vL3SlFNppkawxS6s4iqtU.jpg" alt="image">
+            <h2>Développement Personnel</h2>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+              Doloribus aliquid deleniti a eum molestias illo quod modi 
+              qui maiores sit!
+            </p>
+            <button type=""><a href="#">Plus de détails?</a></button>
+        </div>
+    </div>
+<!-- Développement Personnel -->
+        </div><br><br>
+     </section>
+</body>
+</html>
