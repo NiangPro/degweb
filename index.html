@@ -1,11 +1,241 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>formulaire de contact</title>
+    <style>
+        body {
+           font-family: var(--font-family);
+            margin: 20px;
+            padding: 20px;
+            background-color: #7325da1e;
+        }
+        .description {
+            text-align: center;
+            width: 600px;
+            height: auto;
+            margin: auto;
+            margin-bottom: 30px;
+            margin-top: -30px;
+        }
+        .form {
+            width: 400px;
+            height: auto;
+            background-color: white;
+            padding: 20px;
+            box-shadow: 0 0 10px  #4e46e5a3;
+            border-radius: 8px;
+            position: absolute;
+            left: 120px;
+        }
+
+        .form input[type="text"]{
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            box-sizing: border-box;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            border: none;
+        }
+        .form input[type="email"]{
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            box-sizing: border-box;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            border: none;
+        }
+        .form input[type="tel"]{
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            box-sizing: border-box;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            border: none;
+        }
+        .form textarea{
+            width: 100%;
+            height: 120px;
+            padding: 10px;
+            margin: 8px 0;
+            box-sizing: border-box;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            border: none;
+        }
+        .form input[type="submit"]{
+            background-color: #4e46e5;
+            color: white;
+            padding: 12px 15px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 18px;
+        }
+        .cordonnee {
+            padding: 20px;
+            background-color: #5b46e543;
+            width: 400px;
+            height: 250px;
+            margin-left: 5px;
+            box-shadow: 0 0 10px   #4e46e5a3;
+            border-radius: 8px;
+            position: absolute;
+            top: 0;
+            right: 120px;
+
+        }
+        .cordonnee ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .cordonnee li {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        .cordonnee a {
+            text-decoration: none;
+            color: #4f46e5;
+            font-size: 18px ;
+            font-weight: bold;
+        }
+        .cordonnee ul li img {
+            vertical-align: middle;
+            margin-right: 10px;
+        }
+        .carte {
+            margin-top: 30px;
+            width: 442px;
+            height: 300px;
+            margin-left: 120px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+         iframe {
+            width: 442px;
+            height: 250px;
+            border: none;
+            border-radius: 8px;
+            box-shadow: 0 0 10px   #4e46e5a3;
+            position: absolute;
+            top: 330px;
+            right: 120px;
+        }
+         #contenair {
+            position: relative;
+            width: 100%;  
+            height: 650px;
+        }
+
+        .form input[type="text"]{
+            transition: 0.5s;
+            border: 2px solid #4f46e5;
+            outline: none;
+            border: none;
+        }
+
+         .form input[type="email"]{
+            transition: 0.5s;
+            border: 2px solid #4f46e5;
+            outline: none;
+            border: none;
+         }
+          .form input[type="tel"]{
+            transition: 0.5s;
+            border: 2px solid #4f46e5;
+            outline: none;
+            border: none;
+         }
+
+        textarea{
+            transition: 0.5s;
+            border: 2px solid;
+            outline: none;
+            border: none;
+        }
+        input[type="text"]:hover, input[type="text"]:focus, textarea:hover, textarea:focus{
+            border-color: #4e46e5 !important;
+            box-shadow: 0 0 10px  #4f46e5;
+            transform: scale(1.05);
+        }
+
+        input[type="email"]:hover, input[type="email"]:focus{
+             border-color: #4e46e5 !important;
+            box-shadow: 0 0 10px  #4f46e5;
+            transform: scale(1.05);
+        }
+
+          input[type="tel"]:hover, input[type="tel"]:focus{
+             border-color: #4e46e5 !important;
+            box-shadow: 0 0 10px  #4f46e5;
+            transform: scale(1.05);
+        }
+
+        Input[type="submit"]:hover{
+            transition: 0.8s;
+            background-color: #6b59f7;
+            box-shadow: 0 0 10px  #4f46e5;
+            transform: scale(1.08);
+        }
+
+        input[type="submit"]:focus{
+            outline: none;
+            background-color: green;
+            transition: 0.8s;
+        }
+
+    </style>
 </head>
 <body>
-    <h1>Degg web</h1>
+     <section>
+        <div class="description">
+    <h1 style="color:  #4f46e5;">Contactez-nous</h1>
+    <p style="color: rgba(0, 0, 0, 0.471);">Une question, une idée ou un projet à partager ? Nous serions ravis d’échanger avec vous ! 
+        Contactez-nous et bénéficiez d’une réponse rapide et personnalisée.</p>
+        </div>
+        <Nav id="contenair">
+         <div class="form">
+            <form action="" method="">
+                <Label style="font-size: 25px; font-weight: bold;";>formulaire de contact</Label>
+                <br><br>
+                <label for="name">Nom complet :</label><br>
+                <input type="text" id="name" name="name" required placeholder="Votre nom et prenom"><br><br>
+
+                <label for="email">Email :</label><br>
+                <input type="email" id="email" name="email" required placeholder="Votre adress mail"><br><br>
+
+                <label for="telephone">Téléphone :</label><br>
+                <input type="tel" id="telephone" name="telephone" required placeholder="Ex: +221774674567 ou 774674567"><br><br>
+
+                <label for="message">Message :</label><br>
+                <textarea id="message" name="message" rows="4" required></textarea><br><br>
+
+                <input type="submit" value="Envoyer">
+            </form>
+         </div>
+         <div class="cordonnee">
+            <h2 style="color:#4f46e5;">Nos coordonnées</h2>
+            <p style="color: #4f46e5;">Nous restons joignable directement pour toutes informations supplémentaires</p>
+            <ul>
+                <li><img src="https://cdn-icons-png.flaticon.com/128/3624/3624711.png" alt="email" width="30" height="20"> <a href="">contact@deggweb.com</a></li>
+                <li><img src="https://cdn-icons-png.flaticon.com/128/1034/1034131.png" alt="telephone" width="30" height="20" > +33 456 34 76</li>
+                <li><img src="https://cdn-icons-png.flaticon.com/128/3870/3870998.png" alt="adress" width="30" height="20"> Parcelles Assainies Unité 17, Dakar (Sénégal)</li>
+
+            </ul>
+            <a href=""><img src="https://cdn-icons-png.flaticon.com/128/5968/5968764.png" alt="icone facebook" width="30" height="30"></a>
+            <a href=""><img src="https://cdn-icons-png.flaticon.com/128/3670/3670051.png" alt="icone whatsapp" width="30" height="30"></a>
+            <a href=""><img src="https://cdn-icons-png.flaticon.com/128/3955/3955024.png" alt="icone instagram" width="30" height="30"></a>
+            <a href=""><img src="https://cdn-icons-png.flaticon.com/128/3670/3670151.png" alt="icone twitter" width="30" height="30"></a>
+            </div>
+             <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3858.159730561681!2d-17.442174026292633!3d14.760029373156351!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xec10da1efcce79b%3A0x56646079e625a5e1!2sSunu%20Code!5e0!3m2!1sfr!2ssn!4v1761241839532!5m2!1sfr!2ssn" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+
+             </iframe>   
+         </Nav>
+        </section>
 </body>
 </html>
